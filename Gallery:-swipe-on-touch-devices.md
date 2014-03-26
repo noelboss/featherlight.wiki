@@ -17,5 +17,5 @@ If any of these library is present, the navigation buttons are hidden and the `s
 If you don't currently use any "touch" library, we recommend `hammer` if you need complex gestures, or else `detectSwipe` is the shortest and simplest of the bunch.
 
 #### Not supported:
-* [jGestures](http://jgestures.codeplex.com/): works in theory, but use with caution as [events not working well](http://jgestures.codeplex.com/workitem/894)
-* [TouchWipe](http://www.netcu.de/jquery-touchwipe-iphone-ipad-library): Good library, but doesn't use events. Use this [jQuery port](https://github.com/marcandre/detect_swipe) instead.
+* [jGestures](http://jgestures.codeplex.com/): should work in theory, but use with caution as [events used don't work well apparently](http://jgestures.codeplex.com/workitem/894)
+* [TouchWipe](http://www.netcu.de/jquery-touchwipe-iphone-ipad-library): Good simple library, but doesn't use events. Use this [jQuery port](https://github.com/marcandre/detect_swipe) instead.
