@@ -4,7 +4,7 @@ The gallery supports swipe out of the box if any of the following libraries is l
 
 #### Supported:
 
-##### Any jQuery swipe library with 'swipeleft' and 'swiperight' events, including:
+##### Any jQuery swipe library with `swipeleft` and `swiperight` events, including:
 * [jQuery Mobile](http://jquerymobile.com/)
 * [jQuery detectSwipe](https://github.com/marcandre/detect_swipe)
 * [jQuery Mobile events](https://github.com/benmajor/jQuery-Mobile-Events)
