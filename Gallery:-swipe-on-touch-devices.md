@@ -9,6 +9,8 @@ The gallery supports swipe out of the box if any of the following libraries is l
 * [jQuery detectSwipe](https://github.com/marcandre/detect_swipe)
 * [jQuery Mobile events](https://github.com/benmajor/jQuery-Mobile-Events)
 
+*Note*: These all require at least jQuery 1.8
+
 ##### Other (non-jQuery) libraries supported:
 * [hammer](http://eightmedia.github.io/hammer.js/)
 
