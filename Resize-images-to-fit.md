@@ -1,6 +1,8 @@
 By default, featherlight will resize images to fit horizontally and truncate to fit vertically.
 
-To resize in both directions is challenging. You can inspire yourself from this code:
+To resize in both directions is challenging.
+
+Currently, you need to use the `next` branch and inspire yourself from this code:
 
     # This is coffeescript, translate with http://js2coffee.org/
     # uses naturalWidth & Heigth from http://www.jacklmoore.com/notes/naturalwidth-and-naturalheight-in-ie/
