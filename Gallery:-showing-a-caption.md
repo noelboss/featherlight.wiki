@@ -4,9 +4,8 @@ For example, the following code looks for an `<img>` tag within the current targ
 
 ```
 $.featherlightGallery.prototype.afterSlide = function() {
-  var title;
+  var title = this.$currentTarget.find('img').attr('alt');
   this.$instance.find('.title').remove();
-  title = this.$currentTarget.find('img').attr('alt');
-  return $('<div class="title">').text(title).appendTo(this.$instance.find('.featherlight-content'));
+  $('<div class="title">').text(title).appendTo(this.$instance.find('.featherlight-content'));
 };
 ```
