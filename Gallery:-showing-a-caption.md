@@ -3,7 +3,7 @@ While there's no mechanism built in Featherlight gallery to display captions, it
 For example, the following code looks for an `<img>` tag within the current target (typically a `<a>` tag), retreives the value of the `alt` attribute and appends a `<div>` with that content.
 
 ```
-$.featherlightGallery.prototype.afterSlide = function() {
+$.featherlightGallery.prototype.afterContent = function() {
   var caption = this.$elm.find('img').attr('alt');
   this.$instance.find('.caption').remove();
   $('<div class="caption">').text(caption).appendTo(this.$instance.find('.featherlight-content'));
