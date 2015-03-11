@@ -16,7 +16,7 @@ The gallery supports swipe out of the box if any of the following libraries is l
 
 If any of these library is present, the navigation buttons are hidden and the `swipeleft` and `swiperight` events are used instead.
 
-If you don't currently use any "touch" library, we recommend `hammer` if you need complex gestures, or else `detectSwipe` is the shortest and simplest of the bunch.
+If you don't currently use any "touch" library, we recommend the shortest and simplest of the bunch: [jQuery detectSwipe](https://github.com/marcandre/detect_swipe).
 
 #### Not supported:
 * [jGestures](http://jgestures.codeplex.com/): should work in theory, but use with caution as [events used don't work well apparently](http://jgestures.codeplex.com/workitem/894)
