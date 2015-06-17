@@ -1,6 +1,6 @@
 One of the most common things I've needed to implement when using Featherlight is a custom loader of some sort. In the past I've used SVG images and a few other methods, but I was never really happy with any them. 
 
-I recently created a [Featherlight WordPress plugin](https://wordpress.org/plugins/wp-featherlight/) for release on the plugin repository and found myself faced with the problem again. I wanted to try to solve this elegantly since I knew it could wind up being distributed on quite a lot of sites.
+I recently created a [Featherlight WordPress plugin](http://www.wpsitecare.com/wp-featherlight/) for release on the plugin repository and found myself faced with the problem again. I wanted to try to solve this elegantly since I knew it could wind up being distributed on quite a lot of sites.
 
 What I settled on is a fully-CSS loader animation which depends on the `.featherlight-loading` class that is added while content is being fetched. The nice thing is that it can easily be customized to display however you like since it's only using CSS. Here is how it looks by default:
 
