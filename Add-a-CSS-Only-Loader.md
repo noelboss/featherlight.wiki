@@ -61,3 +61,5 @@ In order to set up the loader and start customizing it, you just need to add the
 	display: none;
 }
 ```
+
+In a similar fashion, you can use the close icon, [as suggested in this issue](https://github.com/noelboss/featherlight/issues/108#issuecomment-152194097)
