@@ -40,26 +40,24 @@ In order to set up the loader and start customizing it, you just need to add the
 }
 
 .featherlight-loading .featherlight-content {
-	-webkit-animation: featherlightLoader 1s infinite linear;
-	animation: featherlightLoader 1s infinite linear;
-	background: transparent;
-	border: 8px solid #909090;
-	border-left-color: #fff;
-	font-size: 10px;
+  -webkit-animation: featherlightLoader 1s infinite linear;
+          animation: featherlightLoader 1s infinite linear;
+  background: transparent;
+  border: 8px solid #8f8f8f;
+  border-left-color: #fff;
+  border-radius: 80px;
+  width: 80px;
+  height: 80px;
+  min-width: 0;
 }
 
-.featherlight-loading .featherlight-content,
-.featherlight-loading .featherlight-content:after {
-	-webkit-border-radius: 80px;
-	border-radius: 80px;
-	height: 80px !important;
-	width: 80px !important;
-	min-width: 0;
+.featherlight-loading .featherlight-content > * {
+  display: none !important;
 }
 
 .featherlight-loading .featherlight-close,
 .featherlight-loading .featherlight-inner {
-	display: none;
+  display: none;
 }
 ```
 
