@@ -51,9 +51,9 @@ In order to set up the loader and start customizing it, you just need to add the
 .featherlight-loading .featherlight-content,
 .featherlight-loading .featherlight-content:after {
 	-webkit-border-radius: 10em;
-	border-radius: 10em;
-	height: 10em !important;
-	width: 10em !important;
+	border-radius: 80px;
+	height: 80px !important;
+	width: 80px !important;
 	min-width: 0;
 }
 
