@@ -9,3 +9,5 @@ $.featherlightGallery.prototype.afterContent = function() {
   $('<div class="caption">').text(caption).appendTo(this.$instance.find('.featherlight-content'));
 };
 ```
+
+Here's a [basic example](http://jsfiddle.net/tsgk0L6L/)
