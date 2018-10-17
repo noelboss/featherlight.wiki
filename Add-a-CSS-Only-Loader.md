@@ -17,8 +17,8 @@ In order to set up the loader and start customizing it, you just need to add the
  */
 @-webkit-keyframes featherlightLoader {
 	0% {
-		-webkit-transform: rotate(0deg);
-		transform: rotate(0deg);
+		-webkit-transform: rotate(0);
+		transform: rotate(0);
 	}
 
 	100% {
@@ -29,8 +29,8 @@ In order to set up the loader and start customizing it, you just need to add the
 
 @keyframes featherlightLoader {
 	0% {
-		-webkit-transform: rotate(0deg);
-		transform: rotate(0deg);
+		-webkit-transform: rotate(0);
+		transform: rotate(0);
 	}
 
 	100% {
